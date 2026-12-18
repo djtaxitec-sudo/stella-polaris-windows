@@ -1,5 +1,7 @@
-STELLA POLARIS – WINDOWS-APP  1.0.0
+STELLA POLARIS – WINDOWS-APP  1.0.1
 ===================================
+
+Neu in 1.0.1: dunkle, dünne Scrollbalken statt der weißen Standardleisten.
 
 Was das ist
 -----------

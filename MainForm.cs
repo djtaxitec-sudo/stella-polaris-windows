@@ -13,7 +13,10 @@ public class MainForm : Form
         "document.addEventListener('keydown',function(e){" +
         "if(e.key==='F11'){e.preventDefault();window.chrome.webview.postMessage('f11');}" +
         "else if(e.key==='F10'||(e.ctrlKey&&(e.key==='m'||e.key==='M'))){e.preventDefault();window.chrome.webview.postMessage('menu');}" +
-        "},true);";
+        "},true);" +
+        // dunkle, dünne Scrollbalken statt der weißen Standardleisten
+        "document.addEventListener('DOMContentLoaded',function(){var s=document.createElement('style');" +
+        "s.textContent='*{scrollbar-width:thin;scrollbar-color:#3b4a63 transparent}';document.head.appendChild(s);});";
 
     readonly Prefs prefs = Prefs.Load();
     readonly WebView2 web = new WebView2();
